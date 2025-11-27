@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Repostería</title>
+
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+        :root {
+            --rosa: #FF937E;
+            --cafe-suave: #c1a78d;
+            --crema: #2e1e0f;
+        }
+
+
+        body {
+            background-color: var(--crema);
+            color: var(--cafe-suave);
+        }
+
+
+        .navbar {
+            background-color: var(--cafe-suave) !important;
+        }
+
+
+        h2 {
+            color: var(--rosa) !important;
+        }
+
+
+        .card {
+            background-color: white;
+            border: 3px solid var(--rosa);
+            border-radius: 12px;
+        }
+
+
+        .card-title {
+            color: var(--cafe-suave);
+            font-weight: 600;
+        }
+
+
+        footer {
+            background-color: var(--cafe-suave) !important;
+            color: white;
+        }
+    </style>
+</head>
+
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Postres y pasteles</a>
+            <div id="menu" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#favoritos">Favoritos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#populares">Populares</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- SECCIÓN 1: SOBRE NOSOTROS -->
+    <section id="sobre" class="container text-center my-5">
+        <h2 class="mb-3">Sobre nosotros</h2>
+        <p>
+            Somos una repostería artesanal dedicada a crear pasteles y postres hermosos,
+            delicados y llenos de sabor. Nos encanta crear postres que no solo se vean bonitos,
+            sino que también tengan sabores ricos. Cada receta la hacemos con paciencia,
+            cariño y ese toque casero que se nota.
+            La repostería no es solo hornear, es compartir un pedacito de felicidad en cada postre.
+        </p>
+
+
+        <!-- Imágenes de muestra -->
+        <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/3425045a-61c4-425a-a3bc-12d292ff2889/Derivates/8e21a1c1-5422-489d-ad16-d44d0e72fd0a.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://cdn0.recetasgratis.net/es/posts/6/8/2/galletas_de_mantequilla_con_chocolate_55286_orig.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://recetatorta.com/wp-content/uploads/2021/07/Torta-Matilda.jpg" class="rounded shadow m-3"
+            width="300" , height="200">
+        <img src="https://cdn0.uncomo.com/es/posts/4/1/6/como_hacer_cheesecake_de_oreo_50614_orig.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://cdn.shopify.com/s/files/1/0379/4545/files/07610g-hacer-galletas-mantequilla_large.jpg?928358378489793743"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://www.infobae.com/new-resizer/DGoMOTuyK29Gwu_0GG0rzZg4VGk=/arc-anglerfish-arc2-prod-infobae/public/52E6H6YM2NHAHHAR6S7SL47SEM.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://i.ytimg.com/vi/N_2skh72wSE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBrK-HpGQwyd0FZf-X1asgnDigVawhttps://cdn0.recetasgratis.net/es/posts/6/8/2/galletas_de_mantequilla_con_chocolate_55286_orig.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://www.pequerecetas.com/wp-content/uploads/2022/10/cupcakes-de-chococolate-con-ganache-de-chocolate.jpg"
+            class="rounded shadow m-3" width="300" , height="200">
+        <img src="https://i.blogs.es/396729/como-hacer-carlota-pay-de-limon-1-/450_1000.jpg" class="rounded shadow m-3"
+            width="300" , height="200">
+    </section>
+
+
+    <!-- SECCIÓN 2: Trajetas de favoritos -->
+    <section id="favoritos" class="container my-5">
+        <h2 class="text-center mb-4">Nuestros Dulces Favoritos</h2>
+
+
+        <div class="row">
+            <!-- Cupcakes -->
+            <div class="col-md-4 mb-3">
+                <div class="card text-center p-3">
+                    <img src="https://static.vecteezy.com/system/resources/previews/007/635/516/non_2x/cupcake-logo-icon-design-template-free-vector.jpg"
+                        class="img-fluid rounded mb-2">
+                    <h5 class="card-title">Cupcakes</h5>
+                    <p>Suaves, esponjosos y decorados a mano.</p>
+                </div>
+            </div>
+
+
+            <!-- Pasteles -->
+            <div class="col-md-4 mb-3">
+                <div class="card text-center p-3">
+                    <img src="https://static.vecteezy.com/system/resources/previews/006/816/900/non_2x/cake-icon-on-white-background-flat-style-cake-symbol-cake-sign-free-vector.jpg"
+                        class="img-fluid rounded mb-2">
+                    <h5 class="card-title">Pasteles</h5>
+                    <p>Diseños personalizados para cualquier ocasión.</p>
+                </div>
+            </div>
+
+
+            <!-- Galletas -->
+            <div class="col-md-4 mb-3">
+                <div class="card text-center p-3">
+                    <img src="https://static.vecteezy.com/system/resources/previews/009/965/272/non_2x/delicious-cookie-icon-isolated-contour-symbol-illustration-vector.jpg"
+                        class="img-fluid rounded mb-2">
+                    <h5 class="card-title">Galletas Decoradas</h5>
+                    <p>Perfectas para regalos o eventos especiales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: Tablita de popularidad -->
+    <section id="populares" class="container my-5">
+        <h2 class="text-center mb-4">Popularidad de Nuestros Productos</h2>
+
+
+        <table class="table text-center" style="background-color:white; border:2px solid var(--rosa);">
+            <thead style="background-color:var(--rosa); color:white;">
+                <tr>
+                    <th>Producto</th>
+                    <th>Pedidos por Mes</th>
+                    <th>Popularidad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cupcakes</td>
+                    <td>120</td>
+                    <td>5/5</td>
+                </tr>
+                <tr>
+                    <td>Pasteles</td>
+                    <td>90</td>
+                    <td>4.5/5</td>
+                </tr>
+                <tr>
+                    <td>Galletas</td>
+                    <td>150</td>
+                    <td>5/5</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-3 mt-5">
+        <p>Repostería Victoria :3 </p>
+    </footer>
+
+</html>
